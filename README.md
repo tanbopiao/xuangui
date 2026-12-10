@@ -1,6 +1,6 @@
 # 玄圭（xuangui）
 
-玄圭 · 勘判法度，元宪法/元公理锚点 — 火斗云体系命名占位
+玄圭 · 勘判法度，元宪法/元公理锚点 — 火斗云智AIOS命名占位
 
 ## 定名语义（自《元极恒一·构件定名册》）
 
@@ -89,10 +89,10 @@ MIT
 ---
 
 <p align="center">
-  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🌐 <a href="https://www.huodouai.com">火斗云智AIOS · 官网</a> ｜
   🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
   🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
 </p>
 
-<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
